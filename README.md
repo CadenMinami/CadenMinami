@@ -45,6 +45,8 @@ Interviews you about your product in a real-time voice conversation, pushes back
 ## ⚡ Recent activity
 
 <!-- ACTIVITY:START -->
+- ⬆️ Pushed to [BruinBet](https://github.com/CadenMinami/BruinBet) · Nov 28
+- 🔃 Opened 2 PRs in [BruinBet](https://github.com/CadenMinami/BruinBet) · Nov 28
 - ⬆️ Pushed to [BruinBet](https://github.com/CadenMinami/BruinBet) · Nov 17
 - 🔃 Opened 3 PRs in [BruinBet](https://github.com/CadenMinami/BruinBet) · Nov 17
 - ⬆️ Pushed to [BruinBet](https://github.com/CadenMinami/BruinBet) · Nov 13
